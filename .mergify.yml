@@ -1,1 +1,8 @@
-pull_request_rules: []
+pull_request_rules:
+  - name: token-check
+    conditions:
+      - head=shared
+    actions:
+      comment:
+        bot_account: viagc
+        message: "token check"
